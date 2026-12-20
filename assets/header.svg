@@ -1,0 +1,67 @@
+<svg width="960" height="240" viewBox="0 0 960 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="M Haidir Septian - Software Developer, Web Developer, IoT Enthusiast">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080B12" />
+      <stop offset="55%" stop-color="#0D1320" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.1" />
+      <stop offset="35%" stop-color="#38BDF8" />
+      <stop offset="70%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="64" y1="80" x2="540" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="65%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(820 55) rotate(135) scale(260 180)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 210) rotate(20) scale(280 140)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="url(#grid)" />
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="url(#glowCyan)" />
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="url(#glowIndigo)" />
+
+  <!-- Top accent bar -->
+  <rect x="1" y="1" width="958" height="3" rx="1.5" fill="url(#accentLine)" />
+
+  <!-- Right-side subtle circuit/node motif -->
+  <g stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+    <path d="M740 170 H790 L815 145 H880" />
+    <path d="M770 110 H825 L850 85 H905" stroke="#6366F1" stroke-opacity="0.4" />
+    <path d="M815 145 V195 H865" />
+    <circle cx="740" cy="170" r="3.5" fill="#38BDF8" />
+    <circle cx="880" cy="145" r="4" fill="#38BDF8" />
+    <circle cx="770" cy="110" r="3.5" fill="#6366F1" />
+    <circle cx="905" cy="85" r="4" fill="#6366F1" />
+    <circle cx="865" cy="195" r="3" fill="#38BDF8" />
+  </g>
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748B">
+    <rect x="752" y="42" width="150" height="26" rx="13" fill="#0F172A" stroke="#1E293B" />
+    <circle cx="769" cy="55" r="4" fill="#38BDF8" />
+    <text x="781" y="59" fill="#94A3B8">LAMPUNG, INDONESIA</text>
+  </g>
+
+  <!-- Main copy -->
+  <text x="64" y="68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="2.2" fill="#38BDF8">HELLO, WORLD —</text>
+  <text x="64" y="118" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="url(#nameGrad)">M Haidir Septian</text>
+  <text x="64" y="152" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#CBD5E1">Software Developer  ·  Web Developer  ·  IoT Enthusiast</text>
+  <text x="64" y="186" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-style="italic" fill="#94A3B8">"Building Digital Solutions, Exploring Technology, and Creating Innovation."</text>
+
+  <!-- Subtle bottom bar -->
+  <line x1="64" y1="208" x2="220" y2="208" stroke="url(#accentLine)" stroke-width="2" />
+  <text x="234" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748B">POLINELA · D3 MANAJEMEN INFORMATIKA · GPA 3.66</text>
+</svg>

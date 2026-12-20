@@ -1,0 +1,16 @@
+# Private documents & credentials
+CV M Haidir Septian.pdf
+*.pdf
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+secrets.*
+
+# OS / editor / temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+node_modules/
