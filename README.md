@@ -211,9 +211,9 @@ I'm a **D3 Manajemen Informatika** student at **Politeknik Negeri Lampung** (202
 
 ### 👾 Pac-Man Contribution Graph
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HaidirSeptian/haidirseptian/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HaidirSeptian/haidirseptian/output/pacman-contribution-graph.svg" />
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/HaidirSeptian/haidirseptian/output/pacman-contribution-graph.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HaidirSeptian/haidirseptian/pacman-output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HaidirSeptian/haidirseptian/pacman-output/pacman-contribution-graph.svg" />
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/HaidirSeptian/haidirseptian/pacman-output/pacman-contribution-graph.svg" />
 </picture>
 
 
