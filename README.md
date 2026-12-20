@@ -211,6 +211,151 @@ I'm a **D3 Manajemen Informatika** student at **Politeknik Negeri Lampung** (202
 
 ---
 
+# 🎮 My Little Arcade
+
+<div align="center">
+
+*A tiny collection of nostalgic pixel adventures.*
+
+![Insert Coin](https://img.shields.io/badge/INSERT%20COIN-A98265?style=flat-square)
+![Player 01](https://img.shields.io/badge/PLAYER%2001-405B4B?style=flat-square)
+![Level Up](https://img.shields.io/badge/LEVEL%20UP-658761?style=flat-square)
+![Have Fun](https://img.shields.io/badge/HAVE%20FUN!-A9C8D8?style=flat-square)
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/pacman-maze.gif" alt="Pac-Man style pixel maze chase animation with yellow chomper, dots, and pastel creatures" width="100%" />
+      <br />
+      <strong>🟡 Pac-Man Style Maze</strong>
+      <br />
+      <sub>Dashing through cozy maze walls collecting dots</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/space-invaders.gif" alt="Retro pixel space invaders animation with marching pastel aliens and starfighter bolts" width="100%" />
+      <br />
+      <strong>👾 Space Invaders</strong>
+      <br />
+      <sub>Tiny pastel critters marching across starry skies</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/tetris.gif" alt="Cozy pastel Tetris block stacking and line clear pixel animation" width="100%" />
+      <br />
+      <strong>🧱 Tetris</strong>
+      <br />
+      <sub>Softly falling blocks snapping into neat rows</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/pong.gif" alt="Retro pixel Pong court with two paddles, bouncing ball, and classic scoreboard" width="100%" />
+      <br />
+      <strong>🏓 Pong</strong>
+      <br />
+      <sub>Classic wooden paddles &amp; calm back-and-forth rally</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/pixel-platformer.gif" alt="Pixel platformer explorer running, jumping, and collecting a spinning gold coin" width="100%" />
+      <br />
+      <strong>🏃 Pixel Platformer</strong>
+      <br />
+      <sub>Hopping across grassy ledges to grab gold coins</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/breakout.gif" alt="Retro Breakout pixel paddle bouncing ball into pastel bricks" width="100%" />
+      <br />
+      <strong>🧱 Breakout</strong>
+      <br />
+      <sub>Bouncing pixel ball clearing pastel brick rows</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/snake-game.gif" alt="Cozy pixel snake slithering on cream grid, eating a coral berry and growing" width="100%" />
+      <br />
+      <strong>🐍 Snake</strong>
+      <br />
+      <sub>Growing longer one little berry at a time</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/frogger.gif" alt="Pixel frog hopping safely across road cars and floating river logs" width="100%" />
+      <br />
+      <strong>🐸 Frogger</strong>
+      <br />
+      <sub>Hopping across quiet roads and drifting river logs</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/retro-racing.gif" alt="Top-down retro pixel race car weaving along a tree-lined countryside road" width="100%" />
+      <br />
+      <strong>🏎️ Retro Racing</strong>
+      <br />
+      <sub>Cruising down a sunny pine-lined country road</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>🕹️ Bonus Cozy Cabinets — 6 More Pixel Adventures</strong></summary>
+
+<br />
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/whack-a-mole.gif" alt="Garden-themed Whack-a-Mole pixel animation with cute moles popping out of soil mounds" width="100%" />
+      <br />
+      <strong>🔨 Whack-a-Mole</strong>
+      <br />
+      <sub>Playful garden moles popping up from warm soil</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/pixel-fishing.gif" alt="Pixel character fishing by a rippling blue lake with a jumping coral fish" width="100%" />
+      <br />
+      <strong>🎣 Pixel Fishing</strong>
+      <br />
+      <sub>Quiet lakeside afternoon watching fish leap</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/pixel-farming.gif" alt="Watering pixel soil beds as seeds sprout into blooming flowers" width="100%" />
+      <br />
+      <strong>🌱 Pixel Farming</strong>
+      <br />
+      <sub>Watering sprouts as tiny buds bloom into flowers</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/pixel-dungeon.gif" alt="Tiny hooded adventurer walking through a torch-lit pixel dungeon past a hopping slime" width="100%" />
+      <br />
+      <strong>🕯️ Pixel Dungeon</strong>
+      <br />
+      <sub>Lantern-lit stroll past friendly hopping slimes</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/pixel-space.gif" alt="Tiny pixel rocket gliding past twinkling stars, a ringed planet, and asteroids" width="100%" />
+      <br />
+      <strong>🚀 Space Exploration</strong>
+      <br />
+      <sub>Drifting peacefully past ringed pastel planets</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/arcade/pixel-cat.gif" alt="Cute orange pixel tabby cat walking, chasing a butterfly, and curling up to nap" width="100%" />
+      <br />
+      <strong>🐱 Cat Adventure</strong>
+      <br />
+      <sub>Chasing butterflies before a cozy afternoon nap</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<sub><em>Decorative 16-bit pixel loops crafted as a cozy retro arcade corner — sit back and enjoy the nostalgia!</em></sub>
+
+</div>
+
+---
+
 ## 💌 Let's Stay Connected
 
 <div align="center">
