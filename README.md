@@ -216,8 +216,6 @@ I'm a **D3 Manajemen Informatika** student at **Politeknik Negeri Lampung** (202
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/HaidirSeptian/haidirseptian/output/pacman-contribution-graph.svg" />
 </picture>
 
-### 📊 3D Contribution Profile
-![3D Contribution](./profile-3d-contrib/profile-night-rainbow.svg)
 
 ---
 
