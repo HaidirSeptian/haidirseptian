@@ -6,12 +6,14 @@
 
 **M Haidir Septian** — *Software Developer · Web Developer · IoT Enthusiast*
 
-> *"Building Digital Solutions, Exploring Technology, and Creating Innovation."*
+<em>"Building Digital Solutions, Exploring Technology, and Creating Innovation."</em>
+
+<br /><br />
 
 [![Location](https://img.shields.io/badge/Lampung%2C%20Indonesia-405B4B?style=flat-square&logo=googlemaps&logoColor=F5F1E6)](https://github.com/HaidirSeptian)
-[![Education](https://img.shields.io/badge/D3%20Manajemen%20Informatika-8FAF8A?style=flat-square&logo=bookstack&logoColor=263B35)](https://github.com/HaidirSeptian)
+[![Education](https://img.shields.io/badge/D3%20Manajemen%20Informatika-658761?style=flat-square&logo=bookstack&logoColor=F5F1E6)](https://github.com/HaidirSeptian)
 [![GPA](https://img.shields.io/badge/GPA%203.66%20%2F%204.00-A98265?style=flat-square)](https://github.com/HaidirSeptian)
-[![Status](https://img.shields.io/badge/Always%20Learning-A9C8D8?style=flat-square&labelColor=A9C8D8&color=A9C8D8)](https://github.com/HaidirSeptian)
+[![Status](https://img.shields.io/badge/Always%20Learning-A9C8D8?style=flat-square)](https://github.com/HaidirSeptian)
 
 </div>
 
@@ -80,13 +82,14 @@ I'm a **D3 Manajemen Informatika** student at **Politeknik Negeri Lampung** (202
 
 **Development Interests**
 
-![Web Development](https://img.shields.io/badge/Web%20Development-8FAF8A?style=flat-square&logoColor=263B35)
-![Backend Development](https://img.shields.io/badge/Backend%20Development-8FAF8A?style=flat-square&logoColor=263B35)
-![Software Development](https://img.shields.io/badge/Software%20Development-8FAF8A?style=flat-square&logoColor=263B35)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-A9C8D8?style=flat-square&logoColor=263B35)
-![Internet of Things](https://img.shields.io/badge/Internet%20of%20Things-A9C8D8?style=flat-square&logoColor=263B35)
-![Embedded Systems](https://img.shields.io/badge/Embedded%20Systems-A9C8D8?style=flat-square&logoColor=263B35)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-A98265?style=flat-square&logoColor=F5F1E6)
+![Web Development](https://img.shields.io/badge/Web%20Development-658761?style=flat-square)
+![Backend Development](https://img.shields.io/badge/Backend%20Development-658761?style=flat-square)
+![Software Development](https://img.shields.io/badge/Software%20Development-658761?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-A98265?style=flat-square)
+<br />
+![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-A9C8D8?style=flat-square)
+![Internet of Things](https://img.shields.io/badge/Internet%20of%20Things-A9C8D8?style=flat-square)
+![Embedded Systems](https://img.shields.io/badge/Embedded%20Systems-A9C8D8?style=flat-square)
 
 ---
 
@@ -144,9 +147,9 @@ I'm a **D3 Manajemen Informatika** student at **Politeknik Negeri Lampung** (202
 
 | Recognition | Competition / Event | Organizer |
 | :--- | :--- | :--- |
-| **Juara 2** | Embedded System Competition — TeknoCom 2026 International Competition | Universitas Teknokrat Indonesia |
-| **Juara 3** | Lomba IoT — ITechnoCup 2026 | HMP TIK, Politeknik Negeri Jakarta |
-| **Juara Harapan 2** | Krenova Bang Radin *(Smart Feeder Berbasis AI)* | Pemerintah Kab. Lampung Selatan |
+| **Juara&nbsp;2** | Embedded System Competition — TeknoCom 2026 International Competition | Universitas Teknokrat Indonesia |
+| **Juara&nbsp;3** | Lomba IoT — ITechnoCup 2026 | HMP TIK, Politeknik Negeri Jakarta |
+| **Juara&nbsp;Harapan&nbsp;2** | Krenova Bang Radin *(Smart Feeder Berbasis AI)* | Pemerintah Kab. Lampung Selatan |
 
 ---
 
@@ -181,12 +184,12 @@ I'm a **D3 Manajemen Informatika** student at **Politeknik Negeri Lampung** (202
 
 <br />
 
-<img src="https://github-readme-stats.vercel.app/api?username=HaidirSeptian&show_icons=true&hide_border=true&bg_color=F5F1E6&title_color=405B4B&icon_color=8FAF8A&text_color=263B35" alt="HaidirSeptian GitHub Statistics" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaidirSeptian&layout=compact&hide_border=true&bg_color=F5F1E6&title_color=405B4B&text_color=263B35" alt="HaidirSeptian Most Used Languages" height="150" />
+<img src="https://github-readme-stats.vercel.app/api?username=HaidirSeptian&show_icons=true&hide_border=true&bg_color=F5F1E6&title_color=405B4B&icon_color=658761&text_color=263B35" alt="HaidirSeptian GitHub Statistics" height="140" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaidirSeptian&layout=compact&hide_border=true&bg_color=F5F1E6&title_color=405B4B&text_color=263B35" alt="HaidirSeptian Most Used Languages" height="140" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=HaidirSeptian&hide_border=true&background=F5F1E6&border=8FAF8A&stroke=A9C8D8&ring=405B4B&fire=A98265&currStreakNum=263B35&sideNums=263B35&currStreakLabel=405B4B&sideLabels=405B4B&dates=5C6D63" alt="HaidirSeptian GitHub Streak" height="150" />
+<img src="https://streak-stats.demolab.com?user=HaidirSeptian&hide_border=true&background=F5F1E6&border=8FAF8A&stroke=A9C8D8&ring=405B4B&fire=A98265&currStreakNum=263B35&sideNums=263B35&currStreakLabel=405B4B&sideLabels=405B4B&dates=5C6D63" alt="HaidirSeptian GitHub Streak" height="148" />
 
 </div>
 
@@ -214,7 +217,7 @@ I'm a **D3 Manajemen Informatika** student at **Politeknik Negeri Lampung** (202
 
 [![GitHub](https://img.shields.io/badge/GitHub-HaidirSeptian-405B4B?style=flat-square&logo=github&logoColor=F5F1E6)](https://github.com/HaidirSeptian)
 [![Instagram](https://img.shields.io/badge/Instagram-%40hdrst24-A98265?style=flat-square&logo=instagram&logoColor=F5F1E6)](https://instagram.com/hdrst24)
-[![Email](https://img.shields.io/badge/Email-haidirseptian5%40gmail.com-8FAF8A?style=flat-square&logo=gmail&logoColor=263B35)](mailto:haidirseptian5@gmail.com)
+[![Email](https://img.shields.io/badge/Email-haidirseptian5%40gmail.com-658761?style=flat-square&logo=gmail&logoColor=F5F1E6)](mailto:haidirseptian5@gmail.com)
 
 <br />
 
